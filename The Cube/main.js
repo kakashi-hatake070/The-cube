@@ -2976,7 +2976,7 @@ const animationEngine = ( () => {
       data.scores.push( time );
       data.solves++;
   
-      if ( data.scores.lenght > 100 ) data.scores.shift();
+      if ( data.scores.length > 100 ) data.scores.shift();
   
       let bestTime = false;    
   
@@ -4078,5 +4078,6 @@ const animationEngine = ( () => {
   
   }
   
+  window.gameVersion = '0.99.2';
   window.version = '0.99.2';
   window.game = new Game();
